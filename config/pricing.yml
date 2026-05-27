@@ -1,0 +1,28 @@
+# Anthropic API pricing (USD per 1 million tokens)
+# Source: https://www.anthropic.com/pricing
+# Last updated: 2026-05
+models:
+  claude-opus-4-7:
+    input_per_million: 5.00
+    output_per_million: 25.00
+
+  claude-opus-4-6:
+    input_per_million: 5.00
+    output_per_million: 25.00
+
+  claude-sonnet-4-6:
+    input_per_million: 3.00
+    output_per_million: 15.00
+
+  claude-haiku-4-5:
+    input_per_million: 1.00
+    output_per_million: 5.00
+
+  # Legacy models (may be deprecated — check console)
+  claude-3-5-sonnet-20241022:
+    input_per_million: 3.00
+    output_per_million: 15.00
+
+  claude-3-5-haiku-20241022:
+    input_per_million: 0.80
+    output_per_million: 4.00

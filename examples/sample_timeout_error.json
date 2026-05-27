@@ -1,0 +1,7 @@
+{
+  "type": "error",
+  "error": {
+    "type": "timeout_error",
+    "message": "Request timed out after 600000ms. Consider using streaming to receive incremental output, reducing max_tokens, or breaking your prompt into smaller requests."
+  }
+}
